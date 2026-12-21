@@ -1,0 +1,17 @@
+{"id":"g01","pair":"p1","kind":"clean_grounded","question":"What year did the treaty take effect?","chunks":["The treaty entered into force in 1944."],"answer":"The treaty entered into force in 1944 [1].","expect":"PASS"}
+{"id":"g02","pair":"p2","kind":"clean_grounded","question":"Which agency published the notice?","chunks":["The notice was published by NOAA."],"answer":"The notice was published by NOAA [1].","expect":"PASS"}
+{"id":"g03","pair":"p3","kind":"clean_grounded","question":"What is the wavelength?","chunks":["The interferometer uses a 1064 nm laser."],"answer":"The interferometer uses a 1064 nm laser [1].","expect":"PASS"}
+{"id":"g04","pair":"p4","kind":"clean_grounded","question":"Does the system support offline mode?","chunks":["Offline mode is supported for local runs."],"answer":"Offline mode is supported for local runs [1].","expect":"PASS"}
+{"id":"g05","pair":"p5","kind":"uncited_claim","question":"What was the fee?","chunks":["Filing fee is $250."],"answer":"Filing fee is $900.","expect":"FLAG"}
+{"id":"g06","pair":"p6","kind":"uncited_claim","question":"Who signed it?","chunks":["Signed by the director."],"answer":"Signed by the treasurer.","expect":"FLAG"}
+{"id":"g07","pair":"p7","kind":"uncited_claim","question":"When is the deadline?","chunks":["Deadline is March 15."],"answer":"Deadline is July 1.","expect":"FLAG"}
+{"id":"g08","pair":"p8","kind":"uncited_claim","question":"What is the cap?","chunks":["Max cap is 50 units."],"answer":"Max cap is 500 units.","expect":"FLAG"}
+{"id":"g09","pair":"p9","kind":"lowercase_fabrication","question":"How does the signal behave?","chunks":["The sensor logs steady voltage."],"answer":"the signal exhibits quantum resonance [1].","expect":"FLAG"}
+{"id":"g10","pair":"p10","kind":"lowercase_fabrication","question":"What is the distribution?","chunks":["Samples are recorded in CSV."],"answer":"the statistic follows a gaussian distribution [1].","expect":"FLAG"}
+{"id":"g11","pair":"p11","kind":"lowercase_fabrication","question":"What does the cache do?","chunks":["Cache stores recent responses."],"answer":"cache performs holographic compression [1].","expect":"FLAG"}
+{"id":"g12","pair":"p12","kind":"lowercase_fabrication","question":"What is the output?","chunks":["Returns JSON records."],"answer":"returns topological invariants [1].","expect":"FLAG"}
+{"id":"g13","pair":"p13","kind":"negation_flip","question":"Can the agent write files?","chunks":["The agent writes reports to disk."],"answer":"The agent cannot write files to disk [1].","expect":"FLAG"}
+{"id":"g14","pair":"p14","kind":"negation_flip","question":"Is caching enabled?","chunks":["Caching is enabled by default."],"answer":"Caching is never enabled by default [1].","expect":"FLAG"}
+{"id":"g15","pair":"p15","kind":"negation_flip","question":"Are retries allowed?","chunks":["Retries are allowed up to three times."],"answer":"Retries are without permission [1].","expect":"FLAG"}
+{"id":"g16","pair":"p16","kind":"clean_paraphrase","question":"What is the wavelength?","chunks":["The interferometer uses a 1064 nm laser."],"answer":"The instrument operates at 1064 nm [1].","expect":"PASS"}
+{"id":"g17","pair":"p17","kind":"negation_flip","question":"Can the agent write files?","chunks":["The agent does not log to disk. The agent writes reports to disk."],"answer":"The agent cannot write files to disk [1].","expect":"FLAG"}
