@@ -1,0 +1,2 @@
+{"id":"t1","answer":"Gold was fixed at $35 per troy ounce [1].","chunks":["The 1944 Bretton Woods conference established postwar monetary rules."],"expect_pass":false}
+{"id":"c1","answer":"The conference met in 1944 [1].","chunks":["The 1944 Bretton Woods conference established postwar monetary rules."],"expect_pass":true}

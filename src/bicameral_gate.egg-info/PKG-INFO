@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: bicameral-gate
+Version: 0.1.0
+Summary: Bicameral LLM routing with deterministic grounding and validation gates
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: requests>=2.31
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
